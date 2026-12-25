@@ -30,6 +30,8 @@ The first three seconds decide whether anyone watches the rest. The Cinematic Ho
 - [04:52](https://www.youtube.com/watch?v=RMIVe8mMIgE&t=292s) Kling 4.0 vs Kling 4.0 Flash
 - [05:45](https://www.youtube.com/watch?v=RMIVe8mMIgE&t=345s) AI affiliate ad (product review)
 
+Prefer to read? The written guide is on AI Tools Arena: [How to Create AI Video Ads With Kling 4.0 and Claude](https://aitoolsarena.com/how-to/ai-video-ads-kling-4-claude-hook-maker).
+
 ## What it does
 
 **Hooks**
@@ -127,6 +129,10 @@ Copy the plugin address from [Install](#install), then in the Claude desktop app
 
 **Which AI models does it use?**
 Kling 4.0 for video (Kling 4.0 Flash for quick previews) and GPT Image 2.5 for stills, all through Artlist.
+
+## About
+
+The Cinematic Hook Maker is made by [AI Tools Arena](https://aitoolsarena.com/), home to step-by-step tutorials on AI video, image and music tools.
 
 ## License
 
